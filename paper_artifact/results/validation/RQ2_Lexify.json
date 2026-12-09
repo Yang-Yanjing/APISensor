@@ -1,0 +1,36 @@
+{
+  "rq": "RQ2",
+  "dataset": "Lexify",
+  "seed": 42,
+  "exit_code": 0,
+  "source_sha256": "5239d6c16ecba19d5455aaf0b2671bec01f3862fad896bea1b56fed50b63cd45",
+  "executed_sha256": "5239d6c16ecba19d5455aaf0b2671bec01f3862fad896bea1b56fed50b63cd45",
+  "input_sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+  "adapter_edits": [
+    "Proj input selector; UTF-8 newline serialization"
+  ],
+  "elapsed_seconds": 58.199754300003406,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "drain3": "0.9.11"
+  },
+  "metrics": {
+    "pga": 0.8173,
+    "rga": 0.8586,
+    "fga": 0.8374,
+    "purity": 0.9003
+  },
+  "archived_target": {
+    "pga": 0.8359,
+    "rga": 0.8232,
+    "fga": 0.8295,
+    "purity": 0.9216
+  },
+  "matches_archive_rounded_4dp": false
+}

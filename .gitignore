@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.egg-info/
+build/
+dist/
+output/
+paper_artifact/runs/
+paper_artifact/data/
+paper_artifact/private_archive/
+.env
+*.pem
+*.key

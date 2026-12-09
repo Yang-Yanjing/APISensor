@@ -1,0 +1,18 @@
+{
+  "algorithm_sha256": "113A5D929F5E8E6C5802E9320193E4527D425CB2C2B06E3A45E111D527B27237",
+  "input_sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+  "groups": [
+    {
+      "concurrency": 1,
+      "runs": 1,
+      "pga_mean": 0.982,
+      "pga_sample_variance": null,
+      "rga_mean": 0.828,
+      "rga_sample_variance": null,
+      "fga_mean": 0.899,
+      "fga_sample_variance": null,
+      "purity_mean": 0.903,
+      "purity_sample_variance": null
+    }
+  ]
+}

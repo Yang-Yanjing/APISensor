@@ -1,0 +1,12 @@
+{
+  "variant": "Lexify",
+  "seed": 42,
+  "exit_code": 0,
+  "elapsed_seconds": 787.5169244209974,
+  "metrics": {
+    "precision": 0.3732,
+    "recall": 0.7727,
+    "f1": 0.5033
+  },
+  "log": "dsh_gapfill/experiments/corrected_rq2/results/Lexify_seed42.log"
+}

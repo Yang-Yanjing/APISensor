@@ -1,0 +1,8 @@
+.git
+.venv
+.uv-cache
+paper_artifact/data
+paper_artifact/private_archive
+paper_artifact/runs
+output
+__pycache__

@@ -1,0 +1,36 @@
+{
+  "rq": "RQ1",
+  "dataset": "train-ticket",
+  "seed": 42,
+  "exit_code": 0,
+  "source_sha256": "a3bb7cefca708304259e018cd75479c7171ccc2671dece4c6ba93f34c0c0537f",
+  "executed_sha256": "15c97de6cb475215269531a0a3698b4a87e9cd7268447f7235d7e6410f7efc00",
+  "input_sha256": "2ed3ce5eb6866561659ed201918c1e7e4722eb1b19f5b6faf459a5462d92b409",
+  "adapter_edits": [
+    "Proj input selector; UTF-8 newline serialization"
+  ],
+  "elapsed_seconds": 7.3966057999641635,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "drain3": "0.9.11"
+  },
+  "metrics": {
+    "pga": 1.0,
+    "rga": 0.8462,
+    "fga": 0.9167,
+    "purity": 0.9242
+  },
+  "archived_target": {
+    "pga": 1.0,
+    "rga": 0.8462,
+    "fga": 0.9167,
+    "purity": 0.9242
+  },
+  "matches_archive_rounded_4dp": true
+}

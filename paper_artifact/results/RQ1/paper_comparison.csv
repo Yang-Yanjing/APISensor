@@ -1,0 +1,73 @@
+method,project,pga,rga,fga,status
+Optic,Train-Ticket,69.23,84.62,76.15,reported_original_paper
+Optic,HumHub,22.22,11.11,14.81,reported_original_paper
+Optic,Memos,54.17,100.00,70.27,reported_original_paper
+Optic,Overleaf,43.75,37.50,40.38,reported_original_paper
+Optic,Nextcloud,33.33,15.01,20.69,reported_original_paper
+Optic,Dify,25.00,16.48,19.87,reported_original_paper
+Mitproxy2Swagger,Train-Ticket,8.28,100.00,15.29,reported_original_paper
+Mitproxy2Swagger,HumHub,75.00,100.00,85.71,reported_original_paper
+Mitproxy2Swagger,Memos,55.56,100.00,71.43,reported_original_paper
+Mitproxy2Swagger,Overleaf,38.55,100.00,55.65,reported_original_paper
+Mitproxy2Swagger,Nextcloud,54.05,100.00,70.18,reported_original_paper
+Mitproxy2Swagger,Dify,40.64,97.80,57.42,reported_original_paper
+LogCluster,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+LogCluster,HumHub,90.00,100.00,94.74,reported_original_paper
+LogCluster,Memos,78.57,88.00,83.02,reported_original_paper
+LogCluster,Overleaf,34.78,25.00,29.09,reported_original_paper
+LogCluster,Nextcloud,77.78,35.00,48.28,reported_original_paper
+LogCluster,Dify,71.43,60.44,65.48,reported_original_paper
+LogNgram,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+LogNgram,HumHub,64.29,100.00,78.26,reported_original_paper
+LogNgram,Memos,75.76,100.00,86.21,reported_original_paper
+LogNgram,Overleaf,46.27,96.88,62.63,reported_original_paper
+LogNgram,Nextcloud,82.61,95.00,88.37,reported_original_paper
+LogNgram,Dify,67.42,97.80,79.82,reported_original_paper
+UniParser,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+UniParser,HumHub,64.29,100.00,78.26,reported_original_paper
+UniParser,Memos,74.19,92.00,82.14,reported_original_paper
+UniParser,Overleaf,58.00,90.62,70.73,reported_original_paper
+UniParser,Nextcloud,82.61,95.00,88.37,reported_original_paper
+UniParser,Dify,67.18,96.70,79.28,reported_original_paper
+LogPPT,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+LogPPT,HumHub,64.29,100.00,78.26,reported_original_paper
+LogPPT,Memos,75.76,100.00,86.21,reported_original_paper
+LogPPT,Overleaf,46.27,96.88,62.63,reported_original_paper
+LogPPT,Nextcloud,82.61,95.00,88.37,reported_original_paper
+LogPPT,Dify,67.42,97.80,79.82,reported_original_paper
+LogPPT (GPT5),Train-Ticket,26.67,30.77,28.57,reported_original_paper
+LogPPT (GPT5),HumHub,64.29,100.00,78.26,reported_original_paper
+LogPPT (GPT5),Memos,25.00,32.00,28.07,reported_original_paper
+LogPPT (GPT5),Overleaf,32.69,53.12,40.48,reported_original_paper
+LogPPT (GPT5),Nextcloud,39.13,45.00,41.86,reported_original_paper
+LogPPT (GPT5),Dify,40.00,57.14,47.06,reported_original_paper
+WebAPISearch,Train-Ticket,80.00,30.77,44.44,reported_original_paper
+WebAPISearch,HumHub,69.23,50.00,58.06,reported_original_paper
+WebAPISearch,Memos,50.00,16.00,24.24,reported_original_paper
+WebAPISearch,Overleaf,55.00,34.38,42.31,reported_original_paper
+WebAPISearch,Nextcloud,76.92,50.00,60.61,reported_original_paper
+WebAPISearch,Dify,27.78,10.99,15.75,reported_original_paper
+APID2Spec,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+APID2Spec,HumHub,64.29,100.00,78.26,reported_original_paper
+APID2Spec,Memos,72.73,64.00,68.09,reported_original_paper
+APID2Spec,Overleaf,50.00,90.62,64.44,reported_original_paper
+APID2Spec,Nextcloud,81.82,90.00,85.71,reported_original_paper
+APID2Spec,Dify,65.69,73.63,69.43,reported_original_paper
+APICARV,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+APICARV,HumHub,64.29,100.00,78.26,reported_original_paper
+APICARV,Memos,75.76,100.00,86.21,reported_original_paper
+APICARV,Overleaf,46.27,96.88,62.63,reported_original_paper
+APICARV,Nextcloud,82.61,95.00,88.37,reported_original_paper
+APICARV,Dify,67.42,97.80,79.82,reported_original_paper
+APIDrain3,Train-Ticket,86.67,100.00,92.86,reported_original_paper
+APIDrain3,HumHub,81.82,100.00,90.00,reported_original_paper
+APIDrain3,Memos,74.19,92.00,82.14,reported_original_paper
+APIDrain3,Overleaf,62.50,62.50,62.50,reported_original_paper
+APIDrain3,Nextcloud,78.95,75.00,76.92,reported_original_paper
+APIDrain3,Dify,67.42,97.80,79.82,reported_original_paper
+APISensor,Train-Ticket,100.00,84.62,91.67,reported_original_paper
+APISensor,HumHub,85.71,100.00,92.31,reported_original_paper
+APISensor,Memos,96.15,100.00,98.04,reported_original_paper
+APISensor,Overleaf,100.00,93.75,96.77,reported_original_paper
+APISensor,Nextcloud,94.74,90.00,92.31,reported_original_paper
+APISensor,Dify,98.89,97.80,98.34,reported_original_paper

@@ -1,0 +1,148 @@
+{
+  "scope": "revision_rerun_diagnostics",
+  "table_v_modified": false,
+  "projects": [
+    {
+      "project": "train-ticket",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 15,
+        "ground_truth": 13,
+        "true_positive": 11,
+        "precision": 0.7333333333333333,
+        "recall": 0.8461538461538461,
+        "f1": 0.7857142857142856
+      },
+      "category_counts": {
+        "exact_literal": 13,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 2,
+        "unmatched_truth": 0
+      }
+    },
+    {
+      "project": "humhub",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 22,
+        "ground_truth": 18,
+        "true_positive": 18,
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1": 0.9
+      },
+      "category_counts": {
+        "exact_literal": 18,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 4,
+        "unmatched_truth": 0
+      }
+    },
+    {
+      "project": "memos",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 29,
+        "ground_truth": 25,
+        "true_positive": 25,
+        "precision": 0.8620689655172413,
+        "recall": 1.0,
+        "f1": 0.9259259259259259
+      },
+      "category_counts": {
+        "exact_literal": 25,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 4,
+        "unmatched_truth": 0
+      }
+    },
+    {
+      "project": "overleaf",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 60,
+        "ground_truth": 32,
+        "true_positive": 30,
+        "precision": 0.5,
+        "recall": 0.9375,
+        "f1": 0.6521739130434783
+      },
+      "category_counts": {
+        "exact_literal": 30,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 30,
+        "unmatched_truth": 2
+      }
+    },
+    {
+      "project": "nextcloud",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 19,
+        "ground_truth": 20,
+        "true_positive": 17,
+        "precision": 0.8947368421052632,
+        "recall": 0.85,
+        "f1": 0.8717948717948718
+      },
+      "category_counts": {
+        "exact_literal": 17,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 2,
+        "unmatched_truth": 3
+      }
+    },
+    {
+      "project": "dify",
+      "scope": "revision_rerun_diagnostics",
+      "seed": 42,
+      "legacy_exact_set_metrics": {
+        "predictions": 182,
+        "ground_truth": 91,
+        "true_positive": 63,
+        "precision": 0.34615384615384615,
+        "recall": 0.6923076923076923,
+        "f1": 0.46153846153846156
+      },
+      "category_counts": {
+        "exact_literal": 63,
+        "valid_wildcard": 0,
+        "method_mismatch": 0,
+        "origin_mismatch": 0,
+        "over_generalized_wildcard": 0,
+        "unmatched_prediction": 119,
+        "unmatched_truth": 28
+      }
+    }
+  ],
+  "aggregate_category_counts": {
+    "exact_literal": 166,
+    "method_mismatch": 0,
+    "origin_mismatch": 0,
+    "over_generalized_wildcard": 0,
+    "unmatched_prediction": 161,
+    "unmatched_truth": 33,
+    "valid_wildcard": 0
+  },
+  "all_legacy_metrics_match_seed42_run_results": true
+}

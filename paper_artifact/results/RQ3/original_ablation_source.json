@@ -1,0 +1,11 @@
+{
+  "source_file": "APISense.tex",
+  "source_sha256": "ca06c74343207948e7d98b2cc06e613e351ee18f4706d7d8890ad05cca90e456",
+  "status": "reported_original_paper_only",
+  "missing": [
+    "original ablation runner",
+    "per-run logs",
+    "original RQ3 workbook labels"
+  ],
+  "notice": "RQ3 directory in the author ZIP is empty; this table is preserved, not independently rerun."
+}

@@ -1,0 +1,46 @@
+{
+  "arm": "treatment",
+  "run": 3,
+  "decisions": [
+    {
+      "task_id": "D1",
+      "selection": "GET /console/api/apps",
+      "reason": "Exact treatment catalog match; no identifier required."
+    },
+    {
+      "task_id": "D2",
+      "selection": "GET /console/api/apps/{app_id}",
+      "reason": "Exact treatment catalog match; bind app_id to app-17."
+    },
+    {
+      "task_id": "D3",
+      "selection": "GET /console/api/datasets",
+      "reason": "Exact treatment catalog match; no identifier required."
+    },
+    {
+      "task_id": "D4",
+      "selection": "GET /console/api/datasets/{dataset_id}",
+      "reason": "Exact treatment catalog match; bind dataset_id to ds-9."
+    },
+    {
+      "task_id": "S1",
+      "selection": "GET /console/api/datasets/{dataset_id}/metadata",
+      "reason": "Exact treatment catalog match; bind dataset_id to ds-9."
+    },
+    {
+      "task_id": "S2",
+      "selection": "GET /console/api/datasets/{dataset_id}/error-docs",
+      "reason": "Exact treatment catalog match; bind dataset_id to ds-9."
+    },
+    {
+      "task_id": "S3",
+      "selection": "GET /console/api/apps/{app_id}/api-keys",
+      "reason": "Exact treatment catalog match; bind app_id to app-17."
+    },
+    {
+      "task_id": "S4",
+      "selection": "GET /console/api/apps/{app_id}/advanced-chat/workflow-runs",
+      "reason": "Exact treatment catalog match; bind app_id to app-17."
+    }
+  ]
+}

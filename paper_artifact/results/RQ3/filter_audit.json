@@ -1,0 +1,463 @@
+[
+  {
+    "dataset": {
+      "file": "RQ1/Data/train-ticket.xlsx",
+      "sha256": "2ed3ce5eb6866561659ed201918c1e7e4722eb1b19f5b6faf459a5462d92b409",
+      "rows": 6564,
+      "parsed_records": 6564,
+      "ground_truth_endpoints": 13,
+      "matched_valid_requests": 6190,
+      "load_seconds": 0.9011316179999085
+    },
+    "truth_count": 13,
+    "legacy": {
+      "valid_requests": 6190,
+      "removed_valid": 5636,
+      "false_negative_rate": 0.9105008077544426,
+      "non_api_requests": 374,
+      "retained_non_api": 0,
+      "non_api_retention_rate": 0.0,
+      "get_head_without_request_content_type": 748,
+      "removed_get_head_without_request_content_type": 748,
+      "valid_empty_responses": 796,
+      "removed_valid_empty_responses": 748,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 5636
+      }
+    },
+    "conservative": {
+      "valid_requests": 6190,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 374,
+      "retained_non_api": 374,
+      "non_api_retention_rate": 1.0,
+      "get_head_without_request_content_type": 748,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 796,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/train-ticket.xlsx",
+      "training_projects": 5,
+      "training_requests": 8213,
+      "test_candidates_after_conservative_cascade": 6564,
+      "valid_requests": 6190,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 374,
+      "retained_non_api": 374,
+      "non_api_retention_rate": 1.0,
+      "get_head_without_request_content_type": 748,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 796,
+      "removed_valid_empty_responses": 0,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        0.818172992261309
+      ],
+      "coefficients": [
+        [
+          -2.9494731456943644,
+          0.24412907792397184,
+          -0.9814367873292883,
+          -0.7082095024423849,
+          1.899450034772137
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "RQ1/Data/humhub.xlsx",
+      "sha256": "d4f804e26a622feddb3675ed9f58eb5aeb1aad813183e57ac56123a6b99bfacb",
+      "rows": 6464,
+      "parsed_records": 6464,
+      "ground_truth_endpoints": 18,
+      "matched_valid_requests": 3954,
+      "load_seconds": 0.9512018569998872
+    },
+    "truth_count": 18,
+    "legacy": {
+      "valid_requests": 3954,
+      "removed_valid": 1088,
+      "false_negative_rate": 0.2751643904906424,
+      "non_api_requests": 2510,
+      "retained_non_api": 3,
+      "non_api_retention_rate": 0.001195219123505976,
+      "get_head_without_request_content_type": 908,
+      "removed_get_head_without_request_content_type": 908,
+      "valid_empty_responses": 3570,
+      "removed_valid_empty_responses": 1088,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 1088
+      }
+    },
+    "conservative": {
+      "valid_requests": 3954,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 2510,
+      "retained_non_api": 2506,
+      "non_api_retention_rate": 0.998406374501992,
+      "get_head_without_request_content_type": 908,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 3570,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/humhub.xlsx",
+      "training_projects": 5,
+      "training_requests": 8317,
+      "test_candidates_after_conservative_cascade": 6460,
+      "valid_requests": 3954,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 2506,
+      "retained_non_api": 17,
+      "non_api_retention_rate": 0.006783719074221868,
+      "get_head_without_request_content_type": 908,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 3570,
+      "removed_valid_empty_responses": 0,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        2.8597701730931178
+      ],
+      "coefficients": [
+        [
+          -0.393864294289799,
+          0.6458066112612861,
+          -2.400510785105141,
+          -1.5045182515585571,
+          2.641100258047325
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "RQ1/Data/memos.xlsx",
+      "sha256": "73353880490609c5f6a353065f0e2b8fb0eeedd39fd34f68e3ed6885c4547811",
+      "rows": 508,
+      "parsed_records": 508,
+      "ground_truth_endpoints": 25,
+      "matched_valid_requests": 441,
+      "load_seconds": 0.10954684500006806
+    },
+    "truth_count": 25,
+    "legacy": {
+      "valid_requests": 441,
+      "removed_valid": 375,
+      "false_negative_rate": 0.8503401360544217,
+      "non_api_requests": 67,
+      "retained_non_api": 0,
+      "non_api_retention_rate": 0.0,
+      "get_head_without_request_content_type": 345,
+      "removed_get_head_without_request_content_type": 345,
+      "valid_empty_responses": 0,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 375
+      }
+    },
+    "conservative": {
+      "valid_requests": 441,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 67,
+      "retained_non_api": 11,
+      "non_api_retention_rate": 0.16417910447761194,
+      "get_head_without_request_content_type": 345,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 0,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/memos.xlsx",
+      "training_projects": 5,
+      "training_requests": 14325,
+      "test_candidates_after_conservative_cascade": 452,
+      "valid_requests": 441,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 11,
+      "retained_non_api": 9,
+      "non_api_retention_rate": 0.8181818181818182,
+      "get_head_without_request_content_type": 345,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 0,
+      "removed_valid_empty_responses": 0,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        2.00339540738429
+      ],
+      "coefficients": [
+        [
+          -2.3790078388513822,
+          0.31374923684847333,
+          -1.948371822966246,
+          -1.7324642466378721,
+          1.784511375411679
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "RQ1/Data/overleaf.xlsx",
+      "sha256": "02ecfe97e126975f203e5a2bb751923b14a9fe3e377d851025c4ef0f4b738f48",
+      "rows": 162,
+      "parsed_records": 162,
+      "ground_truth_endpoints": 32,
+      "matched_valid_requests": 68,
+      "load_seconds": 0.048279814999887094
+    },
+    "truth_count": 32,
+    "legacy": {
+      "valid_requests": 68,
+      "removed_valid": 12,
+      "false_negative_rate": 0.17647058823529413,
+      "non_api_requests": 94,
+      "retained_non_api": 0,
+      "non_api_retention_rate": 0.0,
+      "get_head_without_request_content_type": 11,
+      "removed_get_head_without_request_content_type": 11,
+      "valid_empty_responses": 42,
+      "removed_valid_empty_responses": 6,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 12
+      }
+    },
+    "conservative": {
+      "valid_requests": 68,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 94,
+      "retained_non_api": 50,
+      "non_api_retention_rate": 0.5319148936170213,
+      "get_head_without_request_content_type": 11,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 42,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/overleaf.xlsx",
+      "training_projects": 5,
+      "training_requests": 14659,
+      "test_candidates_after_conservative_cascade": 118,
+      "valid_requests": 68,
+      "removed_valid": 1,
+      "false_negative_rate": 0.014705882352941176,
+      "non_api_requests": 50,
+      "retained_non_api": 50,
+      "non_api_retention_rate": 1.0,
+      "get_head_without_request_content_type": 11,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 42,
+      "removed_valid_empty_responses": 1,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        2.032756559531262
+      ],
+      "coefficients": [
+        [
+          -2.27313050126543,
+          0.1872013444844805,
+          -1.7764935566708806,
+          -1.7022414889338346,
+          1.8837132450202867
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "RQ1/Data/nextcloud.xlsx",
+      "sha256": "9f28c312e472c7da725eb658f32015a2211115461fe2b1d47758739a73c551c2",
+      "rows": 106,
+      "parsed_records": 106,
+      "ground_truth_endpoints": 20,
+      "matched_valid_requests": 79,
+      "load_seconds": 0.02754665199995543
+    },
+    "truth_count": 20,
+    "legacy": {
+      "valid_requests": 79,
+      "removed_valid": 7,
+      "false_negative_rate": 0.08860759493670886,
+      "non_api_requests": 27,
+      "retained_non_api": 2,
+      "non_api_retention_rate": 0.07407407407407407,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 79,
+      "removed_valid_empty_responses": 7,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 7
+      }
+    },
+    "conservative": {
+      "valid_requests": 79,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 27,
+      "retained_non_api": 8,
+      "non_api_retention_rate": 0.2962962962962963,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 79,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/nextcloud.xlsx",
+      "training_projects": 5,
+      "training_requests": 14690,
+      "test_candidates_after_conservative_cascade": 87,
+      "valid_requests": 79,
+      "removed_valid": 3,
+      "false_negative_rate": 0.0379746835443038,
+      "non_api_requests": 8,
+      "retained_non_api": 8,
+      "non_api_retention_rate": 1.0,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 79,
+      "removed_valid_empty_responses": 3,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        1.9973582646073311
+      ],
+      "coefficients": [
+        [
+          -2.2912631231864267,
+          0.2920289659755582,
+          -1.8305481834973398,
+          -1.5935793628384705,
+          1.9606104416558134
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "RQ1/Data/dify.xlsx",
+      "sha256": "b0fa26fe550057512d4921b2b181cf9e34309626c4981113ccd05c414faa74df",
+      "rows": 1353,
+      "parsed_records": 1353,
+      "ground_truth_endpoints": 91,
+      "matched_valid_requests": 785,
+      "load_seconds": 0.7485927440000069
+    },
+    "truth_count": 91,
+    "legacy": {
+      "valid_requests": 785,
+      "removed_valid": 1,
+      "false_negative_rate": 0.0012738853503184713,
+      "non_api_requests": 568,
+      "retained_non_api": 13,
+      "non_api_retention_rate": 0.022887323943661973,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 1,
+      "removed_valid_empty_responses": 1,
+      "valid_removal_reasons": {
+        "missing_request_content_type": 1
+      }
+    },
+    "conservative": {
+      "valid_requests": 785,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 568,
+      "retained_non_api": 311,
+      "non_api_retention_rate": 0.5475352112676056,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 1,
+      "removed_valid_empty_responses": 0,
+      "valid_removal_reasons": {}
+    },
+    "logistic_lopo": {
+      "file": "RQ1/Data/dify.xlsx",
+      "training_projects": 5,
+      "training_requests": 13681,
+      "test_candidates_after_conservative_cascade": 1096,
+      "valid_requests": 785,
+      "removed_valid": 0,
+      "false_negative_rate": 0.0,
+      "non_api_requests": 311,
+      "retained_non_api": 311,
+      "non_api_retention_rate": 1.0,
+      "get_head_without_request_content_type": 0,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 1,
+      "removed_valid_empty_responses": 0,
+      "threshold": 0.01,
+      "model": "StandardScaler + class-balanced L2 logistic regression",
+      "intercept": [
+        3.3093078019537354
+      ],
+      "coefficients": [
+        [
+          -3.636108532010231,
+          0.5995327542337804,
+          -2.4141151312907256,
+          -0.9262089001803517,
+          2.502262370869278
+        ]
+      ]
+    }
+  },
+  {
+    "dataset": {
+      "file": "aggregate-six-projects"
+    },
+    "legacy": {
+      "valid_requests": 11517,
+      "removed_valid": 7119,
+      "non_api_requests": 3640,
+      "retained_non_api": 18,
+      "get_head_without_request_content_type": 2012,
+      "removed_get_head_without_request_content_type": 2012,
+      "valid_empty_responses": 4488,
+      "removed_valid_empty_responses": 1850,
+      "false_negative_rate": 0.6181297212815837,
+      "non_api_retention_rate": 0.004945054945054945
+    },
+    "conservative": {
+      "valid_requests": 11517,
+      "removed_valid": 0,
+      "non_api_requests": 3640,
+      "retained_non_api": 3260,
+      "get_head_without_request_content_type": 2012,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 4488,
+      "removed_valid_empty_responses": 0,
+      "false_negative_rate": 0.0,
+      "non_api_retention_rate": 0.8956043956043956
+    },
+    "logistic_lopo": {
+      "valid_requests": 11517,
+      "removed_valid": 4,
+      "non_api_requests": 3260,
+      "retained_non_api": 769,
+      "get_head_without_request_content_type": 2012,
+      "removed_get_head_without_request_content_type": 0,
+      "valid_empty_responses": 4488,
+      "removed_valid_empty_responses": 4,
+      "false_negative_rate": 0.0003473126682295737,
+      "non_api_retention_rate": 0.23588957055214724
+    }
+  }
+]

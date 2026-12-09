@@ -1,0 +1,103 @@
+{
+  "claim": "Runtime grows near-linearly over 10%-100% of Standard.xlsx.",
+  "runs_per_fraction": 3,
+  "table": [
+    {
+      "fraction_percent": 10,
+      "requests_median": 1264.0,
+      "seconds_median": 7.7450531189999765,
+      "seconds_range": [
+        6.752362161000065,
+        9.530180699000084
+      ],
+      "throughput_median_rps": 163.2009465369819,
+      "throughput_range_rps": [
+        132.63127320687846,
+        187.1937508477469
+      ],
+      "peak_rss_median_gb": 0.9108314514160156,
+      "peak_rss_range_gb": [
+        0.893951416015625,
+        0.9112014770507812
+      ]
+    },
+    {
+      "fraction_percent": 25,
+      "requests_median": 3162.0,
+      "seconds_median": 23.744431922000103,
+      "seconds_range": [
+        22.91367295300006,
+        24.980223663999823
+      ],
+      "throughput_median_rps": 133.16806274359794,
+      "throughput_range_rps": [
+        126.58013164857715,
+        137.99620892232397
+      ],
+      "peak_rss_median_gb": 2.0983963012695312,
+      "peak_rss_range_gb": [
+        2.08416748046875,
+        2.10125732421875
+      ]
+    },
+    {
+      "fraction_percent": 50,
+      "requests_median": 6324.0,
+      "seconds_median": 64.80232103000003,
+      "seconds_range": [
+        62.960434579999855,
+        65.03791601500029
+      ],
+      "throughput_median_rps": 97.58909711077052,
+      "throughput_range_rps": [
+        97.23558790754362,
+        100.44403349796596
+      ],
+      "peak_rss_median_gb": 6.553531646728516,
+      "peak_rss_range_gb": [
+        6.533184051513672,
+        6.567710876464844
+      ]
+    },
+    {
+      "fraction_percent": 75,
+      "requests_median": 9486.0,
+      "seconds_median": 83.33619039899986,
+      "seconds_range": [
+        82.67572957399989,
+        83.9229392719999
+      ],
+      "throughput_median_rps": 113.82809742781143,
+      "throughput_range_rps": [
+        113.03226605606883,
+        114.73742111352576
+      ],
+      "peak_rss_median_gb": 7.032981872558594,
+      "peak_rss_range_gb": [
+        6.984619140625,
+        7.059112548828125
+      ]
+    },
+    {
+      "fraction_percent": 100,
+      "requests_median": 12649.0,
+      "seconds_median": 108.49796044499999,
+      "seconds_range": [
+        107.17438981499981,
+        108.61469028900001
+      ],
+      "throughput_median_rps": 116.58283665536788,
+      "throughput_range_rps": [
+        116.45754332442296,
+        118.02259869950464
+      ],
+      "peak_rss_median_gb": 7.024986267089844,
+      "peak_rss_range_gb": [
+        6.940891265869141,
+        7.121269226074219
+      ]
+    }
+  ],
+  "empirical_scaling_exponent": 1.1689275997580413,
+  "source_sha256": "18df846fd604321eef74db64de240ffbc2bca971b414722313da48b78f4eb404"
+}

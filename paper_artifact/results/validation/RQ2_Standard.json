@@ -1,0 +1,36 @@
+{
+  "rq": "RQ2",
+  "dataset": "Standard",
+  "seed": 42,
+  "exit_code": 0,
+  "source_sha256": "5239d6c16ecba19d5455aaf0b2671bec01f3862fad896bea1b56fed50b63cd45",
+  "executed_sha256": "643b566222105bb9008af9beb9109a58ff97f6d829b5529a581b83982eac7b08",
+  "input_sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+  "adapter_edits": [
+    "Proj input selector; UTF-8 newline serialization"
+  ],
+  "elapsed_seconds": 59.73183309996966,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "drain3": "0.9.11"
+  },
+  "metrics": {
+    "pga": 0.982,
+    "rga": 0.8283,
+    "fga": 0.8986,
+    "purity": 0.9026
+  },
+  "archived_target": {
+    "pga": 0.9825,
+    "rga": 0.8485,
+    "fga": 0.9106,
+    "purity": 0.9124
+  },
+  "matches_archive_rounded_4dp": false
+}

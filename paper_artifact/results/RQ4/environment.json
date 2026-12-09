@@ -1,0 +1,15 @@
+{
+  "python": "3.10.22 (main, Oct  6 2026, 02:06:23) [GCC 12.2.0]",
+  "platform": "linux",
+  "cpu_count": 24,
+  "ram_bytes": 16606285824,
+  "torch": "2.2.2+cu121",
+  "torch_cuda_available": false,
+  "torch_geometric": "2.6.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.5.2",
+  "openpyxl": "3.1.5",
+  "drain3": "0.9.11",
+  "max_rss_gb": 0.5010833740234375
+}

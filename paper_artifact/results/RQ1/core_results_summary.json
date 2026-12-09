@@ -1,0 +1,148 @@
+{
+  "summary": [
+    {
+      "project": "dify",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.3462,
+      "precision_sd": 0.0,
+      "recall_mean": 0.6923,
+      "recall_sd": 0.0,
+      "f1_mean": 0.4615,
+      "f1_sd": 0.0,
+      "purity_mean": 0.8017,
+      "purity_sd": 0.0,
+      "elapsed_seconds_median": 8.97010466200004,
+      "elapsed_seconds_min": 8.627980033000085,
+      "elapsed_seconds_max": 9.155541016999905,
+      "peak_rss_gb_median": 0.5505447387695312,
+      "peak_rss_gb_min": 0.5496788024902344,
+      "peak_rss_gb_max": 0.5514030456542969
+    },
+    {
+      "project": "humhub",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.8182,
+      "precision_sd": 0.0,
+      "recall_mean": 1.0,
+      "recall_sd": 0.0,
+      "f1_mean": 0.9,
+      "f1_sd": 0.0,
+      "purity_mean": 0.999,
+      "purity_sd": 0.0,
+      "elapsed_seconds_median": 22.400767606000045,
+      "elapsed_seconds_min": 22.200685008999926,
+      "elapsed_seconds_max": 22.537583799000004,
+      "peak_rss_gb_median": 1.2779426574707031,
+      "peak_rss_gb_min": 1.2702064514160156,
+      "peak_rss_gb_max": 1.2935218811035156
+    },
+    {
+      "project": "memos",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.8604333333333333,
+      "precision_sd": 0.0028867513459481316,
+      "recall_mean": 0.9866666666666667,
+      "recall_sd": 0.023094010767585053,
+      "f1_mean": 0.9191666666666666,
+      "f1_sd": 0.011662475437630437,
+      "purity_mean": 0.8548333333333333,
+      "purity_sd": 0.0051384173957876806,
+      "elapsed_seconds_median": 4.5970991259998755,
+      "elapsed_seconds_min": 4.523862580000014,
+      "elapsed_seconds_max": 4.94106422599998,
+      "peak_rss_gb_median": 0.5430946350097656,
+      "peak_rss_gb_min": 0.5419120788574219,
+      "peak_rss_gb_max": 0.5594520568847656
+    },
+    {
+      "project": "nextcloud",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.8947,
+      "precision_sd": 0.0,
+      "recall_mean": 0.85,
+      "recall_sd": 0.0,
+      "f1_mean": 0.8718,
+      "f1_sd": 0.0,
+      "purity_mean": 0.962,
+      "purity_sd": 0.0,
+      "elapsed_seconds_median": 3.2563382800001364,
+      "elapsed_seconds_min": 3.1939925589999802,
+      "elapsed_seconds_max": 3.35359877399992,
+      "peak_rss_gb_median": 0.5602035522460938,
+      "peak_rss_gb_min": 0.5597610473632812,
+      "peak_rss_gb_max": 0.5607872009277344
+    },
+    {
+      "project": "overleaf",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.5,
+      "precision_sd": 0.0,
+      "recall_mean": 0.9375,
+      "recall_sd": 0.0,
+      "f1_mean": 0.6522,
+      "f1_sd": 0.0,
+      "purity_mean": 0.906,
+      "purity_sd": 0.0,
+      "elapsed_seconds_median": 3.798261933000049,
+      "elapsed_seconds_min": 3.6310337439999785,
+      "elapsed_seconds_max": 3.9825258830001076,
+      "peak_rss_gb_median": 0.54364013671875,
+      "peak_rss_gb_min": 0.5348014831542969,
+      "peak_rss_gb_max": 0.5588150024414062
+    },
+    {
+      "project": "train-ticket",
+      "runs": 3,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "precision_mean": 0.7333,
+      "precision_sd": 0.0,
+      "recall_mean": 0.8462,
+      "recall_sd": 0.0,
+      "f1_mean": 0.7857,
+      "f1_sd": 0.0,
+      "purity_mean": 0.8647,
+      "purity_sd": 0.0,
+      "elapsed_seconds_median": 55.11492325200015,
+      "elapsed_seconds_min": 53.67489680599988,
+      "elapsed_seconds_max": 59.15658865199998,
+      "peak_rss_gb_median": 7.016757965087891,
+      "peak_rss_gb_min": 6.9612274169921875,
+      "peak_rss_gb_max": 7.065460205078125
+    }
+  ],
+  "macro_mean": {
+    "precision": 0.6921388888888889,
+    "recall": 0.8854444444444445,
+    "f1": 0.7650611111111111,
+    "purity": 0.8980388888888888
+  }
+}

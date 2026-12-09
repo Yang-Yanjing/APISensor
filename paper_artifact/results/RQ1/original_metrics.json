@@ -1,0 +1,68 @@
+{
+  "dify": {
+    "metrics": {
+      "pga": 0.9889,
+      "rga": 0.978,
+      "fga": 0.9834,
+      "purity": 0.8193
+    },
+    "log": "results/RQ1/logs/APIGraphSense_dify.log",
+    "original_log_sha256": "0d8999b098fec3d5bbefedb1b465de7c5200f20ba40b6213c98d1efac735f595",
+    "status": "archived_original_log"
+  },
+  "humhub": {
+    "metrics": {
+      "pga": 0.8571,
+      "rga": 1.0,
+      "fga": 0.9231,
+      "purity": 0.9997
+    },
+    "log": "results/RQ1/logs/APIGraphSense_humhub.log",
+    "original_log_sha256": "87e2361932d899189e147f06de181c51a8a3d09f6230553c283431b2e076857e",
+    "status": "archived_original_log"
+  },
+  "memos": {
+    "metrics": {
+      "pga": 0.9615,
+      "rga": 1.0,
+      "fga": 0.9804,
+      "purity": 0.8687
+    },
+    "log": "results/RQ1/logs/APIGraphSense_memos.log",
+    "original_log_sha256": "e725c4531b042b3bf6bdf71aae37ff0da1f6af09d977530e74e4c39ddc750cab",
+    "status": "archived_original_log"
+  },
+  "nextcloud": {
+    "metrics": {
+      "pga": 0.9474,
+      "rga": 0.9,
+      "fga": 0.9231,
+      "purity": 0.9589
+    },
+    "log": "results/RQ1/logs/APIGraphSense_nextcloud.log",
+    "original_log_sha256": "396d1f1b5f8b6c109b16155045053f13ddcb143d8eb3bff66b7f47e1a6234d3c",
+    "status": "archived_original_log"
+  },
+  "overleaf": {
+    "metrics": {
+      "pga": 1.0,
+      "rga": 0.9375,
+      "fga": 0.9677,
+      "purity": 0.9322
+    },
+    "log": "results/RQ1/logs/APIGraphSense_overleaf.log",
+    "original_log_sha256": "b85115202c034d48171f843a2c3135d9a77e09a3570cdfab41f46576857b9303",
+    "status": "archived_original_log"
+  },
+  "train-ticket": {
+    "metrics": {
+      "pga": 1.0,
+      "rga": 0.8462,
+      "fga": 0.9167,
+      "purity": 0.9242
+    },
+    "log": "results/RQ1/logs/APIGraphSense_train-ticket.log",
+    "original_log_sha256": "0efb149c183adc95beee6e0ee894db938bf946c3e281a85e44dc33daaa3a5bad",
+    "status": "archived_original_log"
+  }
+}

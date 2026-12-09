@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "Please cite the APISensor paper when using this tool or benchmark."
+title: "APISENSOR: Robust Discovery of Web API from Runtime Traffic Logs"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Yang
+    given-names: Yanjing
+  - family-names: Zhong
+    given-names: Chenxing
+  - family-names: Han
+    given-names: Ke
+  - family-names: Cheng
+    given-names: Zeru
+  - family-names: Xu
+    given-names: Jinwei
+  - family-names: Zhou
+    given-names: Xin
+  - family-names: Zhang
+    given-names: He
+  - family-names: Liu
+    given-names: Bohan
+repository-code: "https://github.com/Yang-Yanjing/APISensor"
+url: "https://arxiv.org/abs/2603.23852"
+preferred-citation:
+  type: article
+  title: "APISENSOR: Robust Discovery of Web API from Runtime Traffic Logs"
+  authors:
+    - family-names: Yang
+      given-names: Yanjing
+    - family-names: Zhong
+      given-names: Chenxing
+    - family-names: Han
+      given-names: Ke
+    - family-names: Cheng
+      given-names: Zeru
+    - family-names: Xu
+      given-names: Jinwei
+    - family-names: Zhou
+      given-names: Xin
+    - family-names: Zhang
+      given-names: He
+    - family-names: Liu
+      given-names: Bohan
+  year: 2026
+  doi: "10.48550/arXiv.2603.23852"

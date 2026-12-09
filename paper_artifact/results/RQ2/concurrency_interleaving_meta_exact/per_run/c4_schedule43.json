@@ -1,0 +1,20 @@
+{
+  "concurrency": 4,
+  "schedule_seed": 43,
+  "model_seed": 42,
+  "requests": 12649,
+  "algorithm_path": "APIDiscovery_extracted/APIGraphSense/Meta/APIGraphSense.py",
+  "algorithm_sha256": "113A5D929F5E8E6C5802E9320193E4527D425CB2C2B06E3A45E111D527B27237",
+  "input_path_seen_by_algorithm": "data/single/difyfinal.xlsx",
+  "order_sha256": "cd4744a59a73a13dcb4bea5f205e33ce9544f30fb353c0c666ac07d5d304e50d",
+  "cross_application_adjacent_transitions": 6341,
+  "interleaving_ratio": 0.5013440860215054,
+  "elapsed_seconds": 23.73891057599394,
+  "exit_code": 0,
+  "metrics": {
+    "pga": 0.988,
+    "rga": 0.848,
+    "fga": 0.913
+  },
+  "log": "dsh_gapfill/experiments/concurrency_interleaving_meta_exact/results/c4_schedule43.log"
+}

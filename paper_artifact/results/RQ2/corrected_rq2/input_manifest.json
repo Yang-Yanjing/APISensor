@@ -1,0 +1,68 @@
+[
+  {
+    "variant": "Standard",
+    "source": "APIDiscovery_extracted/APIGraphSense/RQ2/Data/Standard.xlsx",
+    "source_sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+    "source_rows": 12649,
+    "parsed_records": 12649,
+    "ground_truth_endpoints": 198,
+    "retained_rows": 12273,
+    "removed_rows": 376,
+    "removed_valid_rows": 0,
+    "output_sha256": "b643c288e7afbb56a573d724a6e923131228d845829dd89f9801007e89a139e0",
+    "filter": "conservative response-oriented cascade; no learned classifier",
+    "metadata": {
+      "file": "RQ2/Data/Standard.xlsx",
+      "sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+      "rows": 12649,
+      "parsed_records": 12649,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11519,
+      "load_seconds": 4.929984463997243
+    }
+  },
+  {
+    "variant": "Interfere",
+    "source": "APIDiscovery_extracted/APIGraphSense/RQ2/Data/Interfere.xlsx",
+    "source_sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+    "source_rows": 303559,
+    "parsed_records": 303559,
+    "ground_truth_endpoints": 198,
+    "retained_rows": 211224,
+    "removed_rows": 92335,
+    "removed_valid_rows": 0,
+    "output_sha256": "5b50814af04b889bc6634b9fa0e9414fa14c70f79ceb59a1aa7bffbe25392aa5",
+    "filter": "conservative response-oriented cascade; no learned classifier",
+    "metadata": {
+      "file": "RQ2/Data/Interfere.xlsx",
+      "sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+      "rows": 303559,
+      "parsed_records": 303559,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11519,
+      "load_seconds": 137.40819238199765
+    }
+  },
+  {
+    "variant": "Lexify",
+    "source": "APIDiscovery_extracted/APIGraphSense/RQ2/Data/Lexify.xlsx",
+    "source_sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+    "source_rows": 252979,
+    "parsed_records": 252979,
+    "ground_truth_endpoints": 198,
+    "retained_rows": 176440,
+    "removed_rows": 76539,
+    "removed_valid_rows": 0,
+    "output_sha256": "b9fe65d6a0a765d5f89d0f3cb32515fec9134af46d3482bb55a00b9b50088fbb",
+    "filter": "conservative response-oriented cascade; no learned classifier",
+    "metadata": {
+      "file": "RQ2/Data/Lexify.xlsx",
+      "sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+      "rows": 252979,
+      "parsed_records": 252979,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11412,
+      "load_seconds": 115.45577221999702
+    }
+  }
+]

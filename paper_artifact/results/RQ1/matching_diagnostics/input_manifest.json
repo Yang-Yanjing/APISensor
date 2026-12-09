@@ -1,0 +1,122 @@
+[
+  {
+    "path": "experiment_runs/results/core_work/train-ticket_seed42/enhanced_api_docs.json",
+    "sha256": "906754d19e4f5b1a716c0b4f9811bcca7b93f8846c896e7008ea84c026dafa08",
+    "bytes": 32344
+  },
+  {
+    "path": "experiment_runs/results/core_work/train-ticket_seed42/logs/APIGraphSense_train-ticket.log",
+    "sha256": "498571ba8862838b1ad9f2e4cc8bf1f185a8414e87cb4292d341abddd87d7bf6",
+    "bytes": 17429
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/train-ticket.xlsx",
+    "sha256": "90cf481c3eeeb95a00960e74e02b1e6cb1cc578095158e5a5ed94040109681bb",
+    "bytes": 295751
+  },
+  {
+    "path": "experiment_runs/results/core_work/train-ticket_seed42/run_result.json",
+    "sha256": "c2a50adf75c75ab5140ec28b9811da05629dccd9fed83098cc76f06464748fb6",
+    "bytes": 313
+  },
+  {
+    "path": "experiment_runs/results/core_work/humhub_seed42/enhanced_api_docs.json",
+    "sha256": "93c352e9409e6626da12dd501d66e04a28d8e2d5ff82769a43973c54fc20754e",
+    "bytes": 69207
+  },
+  {
+    "path": "experiment_runs/results/core_work/humhub_seed42/logs/APIGraphSense_humhub.log",
+    "sha256": "027f019cb4250070b0c2fe9b01aa3951d76725669aa6d40a9886437d450fe194",
+    "bytes": 26640
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/humhub.xlsx",
+    "sha256": "7bda31789354ee03666a865052b0f881c440e1f3e36b2c2738dce0f4fa6b9369",
+    "bytes": 645481
+  },
+  {
+    "path": "experiment_runs/results/core_work/humhub_seed42/run_result.json",
+    "sha256": "83cfdc842a42a4f1ff6b313d2d830a6904575a646da6dd2abd9cc6b9d43f20df",
+    "bytes": 296
+  },
+  {
+    "path": "experiment_runs/results/core_work/memos_seed42/enhanced_api_docs.json",
+    "sha256": "51ff7fef969456ea706480dcc21ebbcb03aa11d1fd9be884f9d9161065d6671b",
+    "bytes": 59940
+  },
+  {
+    "path": "experiment_runs/results/core_work/memos_seed42/logs/APIGraphSense_memos.log",
+    "sha256": "79ba0332d72cc230486cdd9455b5af62aef97f50efdb09daab143734e279014b",
+    "bytes": 29569
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/memos.xlsx",
+    "sha256": "2925d5285e14449aa37b5e67aa0f060156e85a4c656609ac890ca6de29c887df",
+    "bytes": 299739
+  },
+  {
+    "path": "experiment_runs/results/core_work/memos_seed42/run_result.json",
+    "sha256": "9b08ac24d003297c7a1e2f13fac203a1d58a64d88f343396157bdff107cd3b13",
+    "bytes": 298
+  },
+  {
+    "path": "experiment_runs/results/core_work/overleaf_seed42/enhanced_api_docs.json",
+    "sha256": "9a04177ed908eb80bffc0ac6d88d0c7049ee963c4968df187df7a99830f3294c",
+    "bytes": 105731
+  },
+  {
+    "path": "experiment_runs/results/core_work/overleaf_seed42/logs/APIGraphSense_overleaf.log",
+    "sha256": "ed9aef46b36e5e6c73b3669670c034cac46f8e7e9c15b26afa0c20e7a87cb39a",
+    "bytes": 59847
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/overleaf.xlsx",
+    "sha256": "2c8a5efbe36b61087b333895b7919c64de83f3f31f2777c9a4679b7f5bbb5ff1",
+    "bytes": 15195
+  },
+  {
+    "path": "experiment_runs/results/core_work/overleaf_seed42/run_result.json",
+    "sha256": "b4c74779d7dadd275d2e2df8086f0a9b167afa8c4c98cad0a37841e16508f1ba",
+    "bytes": 301
+  },
+  {
+    "path": "experiment_runs/results/core_work/nextcloud_seed42/enhanced_api_docs.json",
+    "sha256": "b58eb9d59c6d104239f68d2ee9a83154a05f84a4eaacdd787f4287a1f8a4b422",
+    "bytes": 36022
+  },
+  {
+    "path": "experiment_runs/results/core_work/nextcloud_seed42/logs/APIGraphSense_nextcloud.log",
+    "sha256": "014ae50875ff8e50e7a6a4b331cad76ce6f91f082bc069055cf16f54e3db7516",
+    "bytes": 20799
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/nextcloud.xlsx",
+    "sha256": "054cd8410705140cdda42200333a18ee436040a8b4aa89f941d807347ca1a291",
+    "bytes": 19166
+  },
+  {
+    "path": "experiment_runs/results/core_work/nextcloud_seed42/run_result.json",
+    "sha256": "80c5ccff28ce23e0bf3d2ce6339a9f20111a48ae73c96b833c1f48c4db5b878a",
+    "bytes": 306
+  },
+  {
+    "path": "experiment_runs/results/core_work/dify_seed42/enhanced_api_docs.json",
+    "sha256": "2c912bf814932af7e27b93f2e2e6aae83c0157ed4b03c40783ca52d12c897300",
+    "bytes": 443149
+  },
+  {
+    "path": "experiment_runs/results/core_work/dify_seed42/logs/APIGraphSense_dify.log",
+    "sha256": "e452af5624887b51c266a3c5ec4fb189ced4c9d7e20252e90ae85d1056fc2107",
+    "bytes": 184600
+  },
+  {
+    "path": "experiment_runs/results/core_inputs/dify.xlsx",
+    "sha256": "ddea29b1df62387ade6fbbdd26c1aef49511dcf215300162ae26402d7b4863b6",
+    "bytes": 1627353
+  },
+  {
+    "path": "experiment_runs/results/core_work/dify_seed42/run_result.json",
+    "sha256": "1719c4d331c61cd2a3fb1f927198b31cb4182d1bd0afe8d986f82811e922ac8f",
+    "bytes": 297
+  }
+]

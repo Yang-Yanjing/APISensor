@@ -1,0 +1,76 @@
+{
+  "runs": [
+    {
+      "file": "control_run1.json",
+      "arm": "control",
+      "tasks": 8,
+      "successes": 4,
+      "task_success_rate": 0.5,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 0
+    },
+    {
+      "file": "control_run2.json",
+      "arm": "control",
+      "tasks": 8,
+      "successes": 4,
+      "task_success_rate": 0.5,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 0
+    },
+    {
+      "file": "control_run3.json",
+      "arm": "control",
+      "tasks": 8,
+      "successes": 4,
+      "task_success_rate": 0.5,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 0
+    },
+    {
+      "file": "treatment_run1.json",
+      "arm": "treatment",
+      "tasks": 8,
+      "successes": 8,
+      "task_success_rate": 1.0,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 4
+    },
+    {
+      "file": "treatment_run2.json",
+      "arm": "treatment",
+      "tasks": 8,
+      "successes": 8,
+      "task_success_rate": 1.0,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 4
+    },
+    {
+      "file": "treatment_run3.json",
+      "arm": "treatment",
+      "tasks": 8,
+      "successes": 8,
+      "task_success_rate": 1.0,
+      "invalid_calls": 0,
+      "invalid_call_rate": 0.0,
+      "shadow_tasks_enabled": 4
+    }
+  ],
+  "control": {
+    "runs": 3,
+    "mean_task_success_rate": 0.5,
+    "mean_invalid_call_rate": 0.0,
+    "mean_shadow_tasks_enabled": 0.0
+  },
+  "treatment": {
+    "runs": 3,
+    "mean_task_success_rate": 1.0,
+    "mean_invalid_call_rate": 0.0,
+    "mean_shadow_tasks_enabled": 4.0
+  }
+}

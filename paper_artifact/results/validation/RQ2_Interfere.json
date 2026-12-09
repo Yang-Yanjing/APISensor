@@ -1,0 +1,36 @@
+{
+  "rq": "RQ2",
+  "dataset": "Interfere",
+  "seed": 42,
+  "exit_code": 0,
+  "source_sha256": "5239d6c16ecba19d5455aaf0b2671bec01f3862fad896bea1b56fed50b63cd45",
+  "executed_sha256": "473aa4b753c387f314a5815cb01e971f16e0d20da40fdede07195da9ac390bc0",
+  "input_sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+  "adapter_edits": [
+    "Proj input selector; UTF-8 newline serialization"
+  ],
+  "elapsed_seconds": 59.698320500028785,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "drain3": "0.9.11"
+  },
+  "metrics": {
+    "pga": 0.9765,
+    "rga": 0.8384,
+    "fga": 0.9022,
+    "purity": 0.9001
+  },
+  "archived_target": {
+    "pga": 0.9766,
+    "rga": 0.8434,
+    "fga": 0.9051,
+    "purity": 0.9172
+  },
+  "matches_archive_rounded_4dp": false
+}

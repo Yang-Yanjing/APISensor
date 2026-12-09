@@ -1,0 +1,767 @@
+[
+  {
+    "dataset": {
+      "file": "RQ2/Data/Standard.xlsx",
+      "sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+      "rows": 12649,
+      "parsed_records": 12649,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11519,
+      "load_seconds": 5.016312452999955
+    },
+    "retained_requests": 12273,
+    "valid_retained_requests": 11519,
+    "stage1_groups": 186,
+    "collision_groups": 6,
+    "affected_endpoints": 23,
+    "affected_requests": 96,
+    "metric": "request-level one-to-one cluster FGA within collision-bearing Stage-1 groups",
+    "drain3_fga": 0.4166666666666667,
+    "rule_splitter_fga": 0.7604166666666666,
+    "kmeans_fga": 0.6979166666666666,
+    "daegc_fga_by_seed": {
+      "42": 0.4166666666666667,
+      "43": 0.4166666666666667,
+      "44": 0.4166666666666667
+    },
+    "daegc_fga_mean": 0.4166666666666667,
+    "daegc_fga_stdev": 0.0,
+    "representative_cases": [
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "<*> id}",
+        "requests": 45,
+        "truth_endpoints": [
+          "(DELETE)api/v1/memo/{memo_id}",
+          "(DELETE)api/v1/resource/{resource_id}",
+          "(GET)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/user/{user_id}"
+        ],
+        "separating_signatures": [
+          [
+            "PATCH",
+            "()",
+            "()",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "404",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "PATCH",
+            "()",
+            "('{\"id\":17,\"nickname\":\"hankebest\",\"username\":\"hankegood\"}\\nContent-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "PATCH",
+            "()",
+            "('{\"id\":17,\"email\":\"2359960031@qq.com\"}\\nContent-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object <*>",
+        "requests": 19,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/clone",
+          "(POST)project/{object_id}/compile",
+          "(POST)project/{object_id}/doc",
+          "(POST)project/{object_id}/folder",
+          "(POST)project/{object_id}/invite",
+          "(POST)project/{object_id}/messages",
+          "(POST)project/{object_id}/references/indexAll",
+          "(POST)project/{object_id}/settings",
+          "(POST)project/{object_id}/upload"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('_csrf', 'projectName')",
+            "200",
+            "application/json"
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'projectName')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'shouldBroadcast')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "('auto_compile',)",
+            "('_csrf', 'check', 'draft', 'incrementalCompilesEnabled', 'rootDoc_id')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'name')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "GET:/project/{object <*>",
+        "requests": 4,
+        "truth_endpoints": [
+          "(GET)project/{object_id}/invites",
+          "(GET)project/{object_id}/messages"
+        ],
+        "separating_signatures": [
+          [
+            "GET",
+            "()",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object id}/doc/{object <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/doc/{object_id}/metadata",
+          "(POST)project/{object_id}/doc/{object_id}/rename"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('name',)",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/apps/text/session/{numeric <*>",
+        "requests": 24,
+        "truth_endpoints": [
+          "(POST)apps/text/session/{numeric_id}/close",
+          "(POST)apps/text/session/{numeric_id}/push",
+          "(POST)apps/text/session/{numeric_id}/sync"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "PROPFIND:/remote.php/dav/systemtags/{numeric <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}",
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}/files"
+        ],
+        "separating_signatures": [
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ],
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "dataset": {
+      "file": "RQ2/Data/Interfere.xlsx",
+      "sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+      "rows": 303559,
+      "parsed_records": 303559,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11519,
+      "load_seconds": 157.84347301699995
+    },
+    "retained_requests": 211224,
+    "valid_retained_requests": 11519,
+    "stage1_groups": 186,
+    "collision_groups": 6,
+    "affected_endpoints": 23,
+    "affected_requests": 96,
+    "metric": "request-level one-to-one cluster FGA within collision-bearing Stage-1 groups",
+    "drain3_fga": 0.4166666666666667,
+    "rule_splitter_fga": 0.7604166666666666,
+    "kmeans_fga": 0.6979166666666666,
+    "daegc_fga_by_seed": {
+      "42": 0.4166666666666667,
+      "43": 0.4166666666666667,
+      "44": 0.4166666666666667
+    },
+    "daegc_fga_mean": 0.4166666666666667,
+    "daegc_fga_stdev": 0.0,
+    "representative_cases": [
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "<*> id}",
+        "requests": 45,
+        "truth_endpoints": [
+          "(DELETE)api/v1/memo/{memo_id}",
+          "(DELETE)api/v1/resource/{resource_id}",
+          "(GET)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/user/{user_id}"
+        ],
+        "separating_signatures": [
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "404",
+            "application/json"
+          ],
+          [
+            "PATCH",
+            "()",
+            "()",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/apps/text/session/{numeric <*>",
+        "requests": 24,
+        "truth_endpoints": [
+          "(POST)apps/text/session/{numeric_id}/close",
+          "(POST)apps/text/session/{numeric_id}/push",
+          "(POST)apps/text/session/{numeric_id}/sync"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('awareness', 'baseVersionEtag', 'documentId', 'sessionId', 'sessionToken', 'steps', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('documentId', 'sessionId', 'sessionToken')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('awareness', 'baseVersionEtag', 'documentId', 'sessionId', 'sessionToken', 'steps', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object id}/doc/{object <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/doc/{object_id}/metadata",
+          "(POST)project/{object_id}/doc/{object_id}/rename"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('name',)",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object <*>",
+        "requests": 19,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/clone",
+          "(POST)project/{object_id}/compile",
+          "(POST)project/{object_id}/doc",
+          "(POST)project/{object_id}/folder",
+          "(POST)project/{object_id}/invite",
+          "(POST)project/{object_id}/messages",
+          "(POST)project/{object_id}/references/indexAll",
+          "(POST)project/{object_id}/settings",
+          "(POST)project/{object_id}/upload"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('content',)",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'projectName')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'name')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('email', 'privileges')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'shouldBroadcast')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "PROPFIND:/remote.php/dav/systemtags/{numeric <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}",
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}/files"
+        ],
+        "separating_signatures": [
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ],
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "GET:/project/{object <*>",
+        "requests": 4,
+        "truth_endpoints": [
+          "(GET)project/{object_id}/invites",
+          "(GET)project/{object_id}/messages"
+        ],
+        "separating_signatures": [
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "()",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "GET",
+            "('limit',)",
+            "()",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "dataset": {
+      "file": "RQ2/Data/Lexify.xlsx",
+      "sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+      "rows": 252979,
+      "parsed_records": 252979,
+      "ground_truth_endpoints": 198,
+      "matched_valid_requests": 11412,
+      "load_seconds": 186.49051639000004
+    },
+    "retained_requests": 176440,
+    "valid_retained_requests": 11412,
+    "stage1_groups": 187,
+    "collision_groups": 5,
+    "affected_endpoints": 21,
+    "affected_requests": 92,
+    "metric": "request-level one-to-one cluster FGA within collision-bearing Stage-1 groups",
+    "drain3_fga": 0.40217391304347827,
+    "rule_splitter_fga": 0.7391304347826086,
+    "kmeans_fga": 0.6847826086956522,
+    "daegc_fga_by_seed": {
+      "42": 0.40217391304347827,
+      "43": 0.40217391304347827,
+      "44": 0.40217391304347827
+    },
+    "daegc_fga_mean": 0.40217391304347827,
+    "daegc_fga_stdev": 0.0,
+    "representative_cases": [
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object id}/doc/{object <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/doc/{object_id}/metadata",
+          "(POST)project/{object_id}/doc/{object_id}/rename"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "()",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('name',)",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "<*> id}",
+        "requests": 45,
+        "truth_endpoints": [
+          "(DELETE)api/v1/memo/{memo_id}",
+          "(DELETE)api/v1/resource/{resource_id}",
+          "(GET)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/memo/{memo_id}",
+          "(PATCH)api/v1/user/{user_id}"
+        ],
+        "separating_signatures": [
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "404",
+            "application/json"
+          ],
+          [
+            "PATCH",
+            "()",
+            "('{\"id\":2479,\"visibility\":\"PROTECTED\"}\\nContent-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "DELETE",
+            "()",
+            "('Content-Type: application/json; charset',)",
+            "200",
+            "application/json"
+          ],
+          [
+            "PATCH",
+            "()",
+            "()",
+            "200",
+            "application/json"
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/project/{object <*>",
+        "requests": 19,
+        "truth_endpoints": [
+          "(POST)project/{object_id}/clone",
+          "(POST)project/{object_id}/compile",
+          "(POST)project/{object_id}/doc",
+          "(POST)project/{object_id}/folder",
+          "(POST)project/{object_id}/invite",
+          "(POST)project/{object_id}/messages",
+          "(POST)project/{object_id}/references/indexAll",
+          "(POST)project/{object_id}/settings",
+          "(POST)project/{object_id}/upload"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('name', 'parent_folder_id')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('_csrf', 'name')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "('auto_compile',)",
+            "('_csrf', 'check', 'draft', 'incrementalCompilesEnabled', 'rootDoc_id')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('name', 'parent_folder_id')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "('auto_compile',)",
+            "('_csrf', 'check', 'draft', 'incrementalCompilesEnabled', 'rootDoc_id')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "POST:/apps/text/session/{numeric <*>",
+        "requests": 24,
+        "truth_endpoints": [
+          "(POST)apps/text/session/{numeric_id}/close",
+          "(POST)apps/text/session/{numeric_id}/push",
+          "(POST)apps/text/session/{numeric_id}/sync"
+        ],
+        "separating_signatures": [
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('awareness', 'baseVersionEtag', 'documentId', 'sessionId', 'sessionToken', 'steps', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('awareness', 'baseVersionEtag', 'documentId', 'sessionId', 'sessionToken', 'steps', 'token', 'version')",
+            "",
+            ""
+          ],
+          [
+            "POST",
+            "()",
+            "('baseVersionEtag', 'documentId', 'filePath', 'sessionId', 'sessionToken', 'token', 'version')",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "origin": "[pseudonymized origin]",
+        "template": "PROPFIND:/remote.php/dav/systemtags/{numeric <*>",
+        "requests": 2,
+        "truth_endpoints": [
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}",
+          "(PROPFIND)remote.php/dav/systemtags/{numeric_id}/files"
+        ],
+        "separating_signatures": [
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ],
+          [
+            "PROPFIND",
+            "()",
+            "('<?xml version',)",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+]

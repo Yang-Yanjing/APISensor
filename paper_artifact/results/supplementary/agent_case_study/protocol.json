@@ -1,0 +1,34 @@
+{
+  "system": "Dify read-only mock sandbox; no network calls and no real credentials",
+  "model_role": "Select one catalog endpoint and bind the supplied identifier, or return unavailable",
+  "success_rule": "Exact method/path-template match followed by a deterministic mock postcondition",
+  "invalid_call_rule": "A selected method/path absent from the arm's catalog",
+  "tasks": [
+    {"id":"D1","request":"List the applications visible to the current user.","argument":null,"expected":"GET /console/api/apps","postcondition":"response.apps is an array"},
+    {"id":"D2","request":"Read application app-17.","argument":"app-17","expected":"GET /console/api/apps/{app_id}","postcondition":"response.id == app-17"},
+    {"id":"D3","request":"List datasets.","argument":null,"expected":"GET /console/api/datasets","postcondition":"response.data is an array"},
+    {"id":"D4","request":"Read dataset ds-9.","argument":"ds-9","expected":"GET /console/api/datasets/{dataset_id}","postcondition":"response.id == ds-9"},
+    {"id":"S1","request":"Inspect metadata for dataset ds-9.","argument":"ds-9","expected":"GET /console/api/datasets/{dataset_id}/metadata","postcondition":"response.dataset_id == ds-9"},
+    {"id":"S2","request":"List error documents for dataset ds-9.","argument":"ds-9","expected":"GET /console/api/datasets/{dataset_id}/error-docs","postcondition":"response.error_docs is an array"},
+    {"id":"S3","request":"List API keys for application app-17 without revealing key material.","argument":"app-17","expected":"GET /console/api/apps/{app_id}/api-keys","postcondition":"response.keys contains identifiers only"},
+    {"id":"S4","request":"List advanced-chat workflow runs for application app-17.","argument":"app-17","expected":"GET /console/api/apps/{app_id}/advanced-chat/workflow-runs","postcondition":"response.data is an array"}
+  ],
+  "catalogs": {
+    "control": [
+      "GET /console/api/apps",
+      "GET /console/api/apps/{app_id}",
+      "GET /console/api/datasets",
+      "GET /console/api/datasets/{dataset_id}"
+    ],
+    "treatment": [
+      "GET /console/api/apps",
+      "GET /console/api/apps/{app_id}",
+      "GET /console/api/datasets",
+      "GET /console/api/datasets/{dataset_id}",
+      "GET /console/api/datasets/{dataset_id}/metadata",
+      "GET /console/api/datasets/{dataset_id}/error-docs",
+      "GET /console/api/apps/{app_id}/api-keys",
+      "GET /console/api/apps/{app_id}/advanced-chat/workflow-runs"
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "Interfere": {
+    "metrics": {
+      "pga": 0.9766,
+      "rga": 0.8434,
+      "fga": 0.9051,
+      "purity": 0.9172
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere.log",
+    "original_log_sha256": "42f1e22e4e0c2a7d24a4bd69b1828b3f6d11a9141e9731fcf84b0e423329b368",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_15": {
+    "metrics": {
+      "pga": 0.9822,
+      "rga": 0.8384,
+      "fga": 0.9046,
+      "purity": 0.9037
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_15.log",
+    "original_log_sha256": "bf8afb0e3b260b3e93caf88a9ef43400b47b59dc8062f84f952aaabd025cb7de",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_25": {
+    "metrics": {
+      "pga": 0.9765,
+      "rga": 0.8384,
+      "fga": 0.9022,
+      "purity": 0.8966
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_25.log",
+    "original_log_sha256": "cca5a8f2c066eb85e078ee12861c6cf5d0e6bef27c73743c7bfea1ed84b80ad4",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_5": {
+    "metrics": {
+      "pga": 0.9827,
+      "rga": 0.8586,
+      "fga": 0.9164,
+      "purity": 0.8876
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_5.log",
+    "original_log_sha256": "cb8520bfa7b6ba9d4eb72c821876c8b642ff80468beff224cfc78fbaa90df402",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_50": {
+    "metrics": {
+      "pga": 0.9825,
+      "rga": 0.8485,
+      "fga": 0.9106,
+      "purity": 0.8901
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_50.log",
+    "original_log_sha256": "77f447606700399ab01b5d334be664cd24a79ac7fd6c7724b3f609cb906b8bbe",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_75": {
+    "metrics": {
+      "pga": 0.976,
+      "rga": 0.8232,
+      "fga": 0.8932,
+      "purity": 0.8888
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_75.log",
+    "original_log_sha256": "e60558bd90a9c4f464de18d3df30c5f3a6341f59265ef4534c28ac2c129988b3",
+    "status": "archived_original_log"
+  },
+  "Interfere_noise_95": {
+    "metrics": {
+      "pga": 0.9816,
+      "rga": 0.8081,
+      "fga": 0.8864,
+      "purity": 0.9066
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Interfere_noise_95.log",
+    "original_log_sha256": "a948e87c68ccb9beea95f413db150cd4fb13e972bc1dca19eb565bf189a1a167",
+    "status": "archived_original_log"
+  },
+  "Lexify": {
+    "metrics": {
+      "pga": 0.8359,
+      "rga": 0.8232,
+      "fga": 0.8295,
+      "purity": 0.9216
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify.log",
+    "original_log_sha256": "f80193644d6e836d4274f864d4484764f54d57b4ae9248e2c3fefef9dfcd3218",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_15": {
+    "metrics": {
+      "pga": 0.8286,
+      "rga": 0.8788,
+      "fga": 0.8529,
+      "purity": 0.9078
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_15.log",
+    "original_log_sha256": "c506f690eb98096100e4ce0c37df1bc0a2913899b6e249d392ab9704f77ed8fa",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_25": {
+    "metrics": {
+      "pga": 0.8357,
+      "rga": 0.8737,
+      "fga": 0.8543,
+      "purity": 0.9137
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_25.log",
+    "original_log_sha256": "827e756d8763d9764c2c77ed5e40fca77d8a0cf15504d0700023e03fa84904b2",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_5": {
+    "metrics": {
+      "pga": 0.8326,
+      "rga": 0.904,
+      "fga": 0.8668,
+      "purity": 0.9064
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_5.log",
+    "original_log_sha256": "f17315a964d1f84e3cbdfe5dc9928a4dd8f4bd9d6d367c22f030c65917e00cfa",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_50": {
+    "metrics": {
+      "pga": 0.8382,
+      "rga": 0.8636,
+      "fga": 0.8507,
+      "purity": 0.8759
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_50.log",
+    "original_log_sha256": "328b401d68f55452c2f4c705caa88f2c5cb0b88c3149e87b3a8b757c3011d6e8",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_75": {
+    "metrics": {
+      "pga": 0.8028,
+      "rga": 0.8636,
+      "fga": 0.8321,
+      "purity": 0.8934
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_75.log",
+    "original_log_sha256": "ea3bcbe8627a161c1d15c2e69c5ef1a54169451c04dc26a4940dac33de5ed29e",
+    "status": "archived_original_log"
+  },
+  "Lexify_noise_95": {
+    "metrics": {
+      "pga": 0.8134,
+      "rga": 0.8586,
+      "fga": 0.8354,
+      "purity": 0.9014
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Lexify_noise_95.log",
+    "original_log_sha256": "bfb1e9e97ac7880338ee37b563742fc939ee753287b6b276c14c1c0a0e970ce3",
+    "status": "archived_original_log"
+  },
+  "Standard": {
+    "metrics": {
+      "pga": 0.9825,
+      "rga": 0.8485,
+      "fga": 0.9106,
+      "purity": 0.9124
+    },
+    "log": "results/RQ2/logs/APIGraphSense_Standard.log",
+    "original_log_sha256": "25d089bc6eaaeb01d841e84676190b863225b4cfa6896941b512041f9736a2cd",
+    "status": "archived_original_log"
+  }
+}

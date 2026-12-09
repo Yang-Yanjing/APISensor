@@ -1,0 +1,36 @@
+{
+  "rq": "RQ1",
+  "dataset": "humhub",
+  "seed": 42,
+  "exit_code": 0,
+  "source_sha256": "a3bb7cefca708304259e018cd75479c7171ccc2671dece4c6ba93f34c0c0537f",
+  "executed_sha256": "832158193bbb19b3491de8cbec038119b7aa7bdd5badca2772c0a3254c06c63e",
+  "input_sha256": "d4f804e26a622feddb3675ed9f58eb5aeb1aad813183e57ac56123a6b99bfacb",
+  "adapter_edits": [
+    "Proj input selector; UTF-8 newline serialization"
+  ],
+  "elapsed_seconds": 18.994520600012038,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "torch": "2.2.2",
+    "torch-geometric": "2.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "drain3": "0.9.11"
+  },
+  "metrics": {
+    "pga": 0.8571,
+    "rga": 1.0,
+    "fga": 0.9231,
+    "purity": 0.9997
+  },
+  "archived_target": {
+    "pga": 0.8571,
+    "rga": 1.0,
+    "fga": 0.9231,
+    "purity": 0.9997
+  },
+  "matches_archive_rounded_4dp": true
+}

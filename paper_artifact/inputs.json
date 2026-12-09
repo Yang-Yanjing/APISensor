@@ -1,0 +1,107 @@
+[
+  {
+    "path": "RQ1/Data/dify.xlsx",
+    "sha256": "b0fa26fe550057512d4921b2b181cf9e34309626c4981113ccd05c414faa74df",
+    "bytes": 3233335
+  },
+  {
+    "path": "RQ1/Data/humhub.xlsx",
+    "sha256": "d4f804e26a622feddb3675ed9f58eb5aeb1aad813183e57ac56123a6b99bfacb",
+    "bytes": 899593
+  },
+  {
+    "path": "RQ1/Data/memos.xlsx",
+    "sha256": "73353880490609c5f6a353065f0e2b8fb0eeedd39fd34f68e3ed6885c4547811",
+    "bytes": 419551
+  },
+  {
+    "path": "RQ1/Data/nextcloud.xlsx",
+    "sha256": "9f28c312e472c7da725eb658f32015a2211115461fe2b1d47758739a73c551c2",
+    "bytes": 25894
+  },
+  {
+    "path": "RQ1/Data/overleaf.xlsx",
+    "sha256": "02ecfe97e126975f203e5a2bb751923b14a9fe3e377d851025c4ef0f4b738f48",
+    "bytes": 72511
+  },
+  {
+    "path": "RQ1/Data/train-ticket.xlsx",
+    "sha256": "2ed3ce5eb6866561659ed201918c1e7e4722eb1b19f5b6faf459a5462d92b409",
+    "bytes": 355070
+  },
+  {
+    "path": "RQ2/Data/Interfere.xlsx",
+    "sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+    "bytes": 17883051
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_15.xlsx",
+    "sha256": "5705feab1b25be7418e6bb4d1455850d2c0169500183a7ec64454a7cfa23087c",
+    "bytes": 7185933
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_25.xlsx",
+    "sha256": "b54df10b4d1e0c9ea508338c1982dc88b6fbbc8c10f3ad4c9505f79361d5ffd3",
+    "bytes": 7276656
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_5.xlsx",
+    "sha256": "399c01497cd3082788653cc1f1305e6d7b32df4aec0889964ad8874f294eb2c1",
+    "bytes": 7065676
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_50.xlsx",
+    "sha256": "57dd9d5336968da202154b4d95e87bfc2d2d63b6eb2604ec96cd907491e3c682",
+    "bytes": 7779169
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_75.xlsx",
+    "sha256": "41795bddfd98110f2f20814d1f05d63b42d2757e87a949a8461425d1beb56d94",
+    "bytes": 9069220
+  },
+  {
+    "path": "RQ2/Data/Interfere_noise_95.xlsx",
+    "sha256": "c1862ec2217fa0f5db6d83e4501c880b37b0958b9884e423a1d607651a60a7e8",
+    "bytes": 17883051
+  },
+  {
+    "path": "RQ2/Data/Lexify.xlsx",
+    "sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+    "bytes": 17144618
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_15.xlsx",
+    "sha256": "8b8e26daa356a2d99e952c0495513698acb4f6a7eb77d57bfd688ecb341d5e66",
+    "bytes": 7062357
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_25.xlsx",
+    "sha256": "e2d99aa8da6e31a29acf7083417d9c379a41df1dbe6a5f82366a88ffeefb664b",
+    "bytes": 7204915
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_5.xlsx",
+    "sha256": "81bf21b115ac06bff6d30a6f226f63caf0b2102bd08da67768b49fc0758dd78f",
+    "bytes": 6964992
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_50.xlsx",
+    "sha256": "d2ea5a15206dbae634bcde664cfb4f15871ccb72dde9a4b80a8c50a948edacc0",
+    "bytes": 7671651
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_75.xlsx",
+    "sha256": "8d2a22b9b86ba1018ce13865e80e0304b3150c3e9a4d600af7bd738f2e1d467e",
+    "bytes": 8895559
+  },
+  {
+    "path": "RQ2/Data/Lexify_noise_95.xlsx",
+    "sha256": "1a7c59ccb7a822276dacaca77ca0db7d3de3d2db16890dbff6bd7bde31e83c70",
+    "bytes": 17144618
+  },
+  {
+    "path": "RQ2/Data/Standard.xlsx",
+    "sha256": "54df5b08a30b6e0c9b463db824bfb5339a8290f61cce31e00722b849f9d4782b",
+    "bytes": 4859321
+  }
+]

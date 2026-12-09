@@ -1,0 +1,7 @@
+method,url,headers,body
+GET,https://demo.example/api/v1/items/101,"{""Content-Type"":""application/json""}","{""id"":101,""name"":""book""}"
+GET,https://demo.example/api/v1/items/102,"{""Content-Type"":""application/json""}","{""id"":102,""name"":""pen""}"
+GET,https://demo.example/api/v1/items/103,"{""Content-Type"":""application/json""}","{""id"":103,""name"":""bag""}"
+POST,https://demo.example/api/v1/items,"{""Content-Type"":""application/json""}","{""name"":""new item""}"
+GET,https://other.example/api/v1/items/201,"{""Content-Type"":""application/json""}","{""id"":201}"
+GET,https://demo.example/static/app.js,"{""Content-Type"":""application/javascript""}",

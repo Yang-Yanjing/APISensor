@@ -1,0 +1,6 @@
+# Metric-only excerpt; original log SHA-256: bf8afb0e3b260b3e93caf88a9ef43400b47b59dc8062f84f952aaabd025cb7de
+2026-02-02 00:57:18,281 - INFO - __main__ -   Precision     = 0.9822
+2026-02-02 00:57:18,281 - INFO - __main__ -   Recall        = 0.8384
+2026-02-02 00:57:18,281 - INFO - __main__ -   F1-Score      = 0.9046
+2026-02-02 00:57:18,281 - INFO - __main__ -   Purity        = 0.9037
+2026-02-02 00:57:18,281 - INFO - __main__ -   NMI           = 0.9597

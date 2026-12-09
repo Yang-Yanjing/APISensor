@@ -1,0 +1,61 @@
+[
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ1\\APIGraphSense.py",
+    "path": "vendor\\RQ1\\APIGraphSense.py",
+    "sha256": "a3bb7cefca708304259e018cd75479c7171ccc2671dece4c6ba93f34c0c0537f"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ1\\daegc.py",
+    "path": "vendor\\RQ1\\daegc.py",
+    "sha256": "481bf09e03fa36337f4c4f1ebba35aebb6feea6628a8a4e38ec5fb3e62d87414"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ1\\caculate.py",
+    "path": "vendor\\RQ1\\caculate.py",
+    "sha256": "f76816525146fa695d078e0b7b165869b94486fecb3d8d0108c4c3547c3a83c8"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ2\\APIGraphSense.py",
+    "path": "vendor\\RQ2\\APIGraphSense.py",
+    "sha256": "5239d6c16ecba19d5455aaf0b2671bec01f3862fad896bea1b56fed50b63cd45"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ2\\daegc.py",
+    "path": "vendor\\RQ2\\daegc.py",
+    "sha256": "481bf09e03fa36337f4c4f1ebba35aebb6feea6628a8a4e38ec5fb3e62d87414"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\RQ2\\caculate.py",
+    "path": "vendor\\RQ2\\caculate.py",
+    "sha256": "f76816525146fa695d078e0b7b165869b94486fecb3d8d0108c4c3547c3a83c8"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\Meta\\APIGraphSense.py",
+    "path": "vendor\\Meta\\APIGraphSense.py",
+    "sha256": "113a5d929f5e8e6c5802e9320193e4527d425cb2c2b06e3a45e111d527b27237"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\Meta\\daegc.py",
+    "path": "vendor\\Meta\\daegc.py",
+    "sha256": "481bf09e03fa36337f4c4f1ebba35aebb6feea6628a8a4e38ec5fb3e62d87414"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\Meta\\caculate.py",
+    "path": "vendor\\Meta\\caculate.py",
+    "sha256": "f76816525146fa695d078e0b7b165869b94486fecb3d8d0108c4c3547c3a83c8"
+  },
+  {
+    "source": "APIDiscovery_extracted\\APIGraphSense\\Meta\\api-discovery.ini",
+    "path": "vendor\\Meta\\api-discovery.ini",
+    "sha256": "9f8b8e5b835cfd4733be6702c990c47f54941f3b73679feceadcb7fa058ceada"
+  },
+  {
+    "source": "experiment_runs/revision_experiments.py",
+    "source_sha256": "5d47adc1dc88d2ba9b75a798d75b2eb0e32299cd0320b43321684dc774bc110b",
+    "path": "scripts/revision_experiments.py",
+    "edits": [
+      "Optional resource import and Windows environment RSS fallback",
+      "Resolve original Drain3 ini from packaged vendor directory; fail if absent"
+    ]
+  }
+]

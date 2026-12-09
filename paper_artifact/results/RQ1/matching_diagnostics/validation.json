@@ -1,0 +1,110 @@
+[
+  {
+    "project": "train-ticket",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 15,
+      "ground_truth": 13,
+      "true_positive": 11,
+      "precision": 0.7333333333333333,
+      "recall": 0.8461538461538461,
+      "f1": 0.7857142857142856
+    },
+    "recorded_seed42": {
+      "precision": 0.7333,
+      "recall": 0.8462,
+      "f1": 0.7857,
+      "purity": 0.8647
+    }
+  },
+  {
+    "project": "humhub",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 22,
+      "ground_truth": 18,
+      "true_positive": 18,
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1": 0.9
+    },
+    "recorded_seed42": {
+      "precision": 0.8182,
+      "recall": 1.0,
+      "f1": 0.9,
+      "purity": 0.999
+    }
+  },
+  {
+    "project": "memos",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 29,
+      "ground_truth": 25,
+      "true_positive": 25,
+      "precision": 0.8620689655172413,
+      "recall": 1.0,
+      "f1": 0.9259259259259259
+    },
+    "recorded_seed42": {
+      "precision": 0.8621,
+      "recall": 1.0,
+      "f1": 0.9259,
+      "purity": 0.8578
+    }
+  },
+  {
+    "project": "overleaf",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 60,
+      "ground_truth": 32,
+      "true_positive": 30,
+      "precision": 0.5,
+      "recall": 0.9375,
+      "f1": 0.6521739130434783
+    },
+    "recorded_seed42": {
+      "precision": 0.5,
+      "recall": 0.9375,
+      "f1": 0.6522,
+      "purity": 0.906
+    }
+  },
+  {
+    "project": "nextcloud",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 19,
+      "ground_truth": 20,
+      "true_positive": 17,
+      "precision": 0.8947368421052632,
+      "recall": 0.85,
+      "f1": 0.8717948717948718
+    },
+    "recorded_seed42": {
+      "precision": 0.8947,
+      "recall": 0.85,
+      "f1": 0.8718,
+      "purity": 0.962
+    }
+  },
+  {
+    "project": "dify",
+    "legacy_metric_matches_run_result": true,
+    "computed_legacy": {
+      "predictions": 182,
+      "ground_truth": 91,
+      "true_positive": 63,
+      "precision": 0.34615384615384615,
+      "recall": 0.6923076923076923,
+      "f1": 0.46153846153846156
+    },
+    "recorded_seed42": {
+      "precision": 0.3462,
+      "recall": 0.6923,
+      "f1": 0.4615,
+      "purity": 0.8017
+    }
+  }
+]
