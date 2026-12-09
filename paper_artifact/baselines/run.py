@@ -14,7 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 mapping={
     'LogCluster':('BL1logCluster','logcluster.py'),
     'LogNgram':('BL2logNgram','logNgram.py'),
-    'UniParser':('BL3UniParser','uniparser.py'),
+    'UniParser':('BL3UniParser','UniParser.py'),
     'LogPPT':('BL4logPPT','logPPT.py'),
     'APICARV':('B3APICARV','apicarv.py'),
     'APIDrain3':('B4Drain3','drain3_api_discovery.py'),
